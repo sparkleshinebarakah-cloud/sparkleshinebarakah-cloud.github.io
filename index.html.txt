@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SparkleShine Barakah</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>SparkleShine Barakah</h1>
+</header>
+
+<section>
+  <h2>Welcome</h2>
+  <p>Discover stylish clothing from SparkleShine Barakah.</p>
+  <button onclick="scrollToProducts()">Shop Now</button>
+</section>
+
+<section id="products">
+  <h2>Our Products</h2>
+  <p>Products coming soon.</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
